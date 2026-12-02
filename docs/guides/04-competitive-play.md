@@ -37,9 +37,20 @@ If you're experiencing additional latency based on where your Battlesnake is hos
 
 ## Testing Your Battlesnake Locally
 
-All Battlesnake game logic is [open source](https://github.com/BattlesnakeOfficial/rules) and available for personal use. If you'd like to run games locally using your own development environment, there's an included CLI.
+All Battlesnake game logic is [open source](https://github.com/BattlesnakeOfficial/rules) and available for personal use. If you'd like to run games locally using your own development environment, install the [Battlesnake CLI](https://github.com/BattlesnakeOfficial/arena/tree/main/cli):
 
-Install the [Battlesnake Rules CLI](https://github.com/BattlesnakeOfficial/rules/tree/main/cli) to get started.
+* You can [download compiled binaries here](https://github.com/BattlesnakeOfficial/arena/releases)
+* or [install with cargo](https://github.com/BattlesnakeOfficial/arena/tree/main/cli#install--cargo) (requires a Rust toolchain)
+
+For example, to watch your Battlesnake play a solo game on an 11x11 board:
+
+```sh
+battlesnake play -W 11 -H 11 --name 'My Battlesnake' --url http://localhost:8000 -g solo --browser
+```
+
+The first time you run a game with `--browser`, Chromium-based browsers will ask for permission: `board.battlesnake.com wants to: Access other apps and services on this device`. Choose **Allow** and the board will play your game.
+
+The CLI runs the `standard`, `solo`, `royale`, `constrictor` and `snail_mode` game types on 7x7, 11x11 and 19x19 boards with 1 to 8 snakes. For wrapped rulesets, other maps, other board sizes or games with more than 8 snakes, the [Battlesnake Rules CLI](https://github.com/BattlesnakeOfficial/rules/tree/main/cli) still has them.
 
 Running games locally can speed up your development cycles significantly, but can also be more complex than using play.battlesnake.com.
 
