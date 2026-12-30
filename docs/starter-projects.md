@@ -191,6 +191,12 @@ export const communityProjects = [
     href: 'https://github.com/bgaechter/battlesnake-starter-cpp',
     author: 'Benny Gaechter',
     authorHref: 'https://github.com/bgaechter'
+  },
+  {
+    name: 'OCaml Starter Project',
+    href: 'https://github.com/jprili/ocaml-starter-snake',
+    author: 'James Paolo Rili',
+    authorHref: 'https://github.com/jprili'
   }
 ]
 
