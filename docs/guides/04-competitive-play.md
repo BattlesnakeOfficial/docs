@@ -50,7 +50,7 @@ battlesnake play -W 11 -H 11 --name 'My Battlesnake' --url http://localhost:8000
 
 The first time you run a game with `--browser`, Chromium-based browsers will ask for permission: `board.battlesnake.com wants to: Access other apps and services on this device`. Choose **Allow** and the board will play your game.
 
-Running games locally can speed up your development cycles significantly, but can also be more complex than using play.battlesnake.com.
+Running games locally can speed up your development cycles significantly, but can also be more complex than using arena.battlesnake.com.
 
 
 ## Brand Matters!

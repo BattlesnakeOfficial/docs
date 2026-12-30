@@ -53,4 +53,4 @@ We're keeping each one secret until its Friday. The [achievements page](https://
 
 ## Questions?
 
-Ask in the [Battlesnake Discord](https://play.battlesnake.com/discord).
+Ask in the [Battlesnake Discord](https://arena.battlesnake.com/discord).
