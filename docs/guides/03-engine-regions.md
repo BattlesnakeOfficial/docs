@@ -11,10 +11,10 @@ Choice of engine region does not affect which Battlesnakes you can play against,
 
 ### What regions are available?
 
-There are three engine regions available, all hosted on Google Cloud Platform.
+There are three engine regions available.
 * US-WEST (Oregon)
 * US-EAST (Virginia)
-* EUROPE (Netherlands)
+* EUROPE (Frankfurt)
 
 Each region is considered equal in terms of performance and availability.
 
